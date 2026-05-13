@@ -1,7 +1,0 @@
-a := 2;
-b := 3;
-c := a+b;
-if c > 4 then
-	print("c is greater than 4");
-else
-	print("c is not greater than 4");
